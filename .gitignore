@@ -1,0 +1,8 @@
+# Exclude VSCode configuration
+.vscode/settings.json
+SweetHome3D-7.5-src/
+SweetHome3DJS-7.5.2-src/
+turbowarp/
+s3onegpio-gh-pages/
+SH3Donegpio/
+Plugin/.gradle/

@@ -1,0 +1,59 @@
+# The name of the plugin, as shown in the menu
+name: "Scratchomised"
+
+# The different menus
+menus:
+  server:
+    start: "Start the server"
+    stop: "Stop the server"
+  export: "Export..."
+  settings: "Settings..."
+
+# The different errors
+errors:
+  error: "Error"
+  server:
+    socket_binding: "Error while biding the socket"
+    null_server: "The server couldn't be created"
+
+# The logging prefix
+log_prefix: "[Scratchomised] "
+
+# Debug window
+debug_window:
+  title: "Scratchomised - Server Debug"
+  status: "Status"
+  status_running: "Server running"
+  status_stopped: "Server stopped"
+  clear: "Clear"
+
+# Export
+export:
+  no_objects: "No objects in the plan. Please add objects before exporting."
+  error: "Error during export"
+  error_title: "Export Error"
+  success: "Export successful!"
+  success_title: "Export Complete"
+  dialog_title: "Export Type"
+  dialog_message: "Choose the export type:"
+  option_block_per_object: "One block per object"
+  option_list_of_objects: "One block with the list of objects"
+  cancel: "Cancel"
+  validate: "Validate"
+  list_object_list_name: "object list"
+  list_lamp_list_name: "lamp list"
+  server_address_var_name: "server address"
+  server_port_var_name: "server port"
+
+# Settings
+settings:
+  title: "Settings"
+  bind_mode:
+    label: "Interface"
+    local: "local"
+    all: "all interfaces"
+  port:
+    label: "Port"
+  restart_prompt: "The server is running. Restart now to apply the settings?"
+  error:
+    invalid: "Invalid settings"
